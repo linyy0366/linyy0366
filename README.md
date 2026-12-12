@@ -1,17 +1,18 @@
-# Hi, I'm James 👋
+# 你好，我是 James
 
-I'm learning programming and using GitHub to keep my notes, exercises, and small projects in one place.
+刚入坑编程。仓库先建起来了，代码还在路上。
 
-## Currently
+## 目前状态
 
-- Learning programming fundamentals
-- Practicing with small exercises and projects
-- Getting comfortable with Git and GitHub
+- 🐍 正在学 Python，从最基础的开始
+- 🧰 目标是能自己写点小工具，解决真问题，而不是只会收藏教程
+- 🌱 这个主页会随着我学的东西慢慢长，不预支人设
 
-## How I learn
+## 我的规矩
 
-- Build small, finish things, and write down what I learned
-- Prefer real projects over copying tutorials
-- Improve a little every week
+- 少收藏，多动手
+- 学了就写下来，写不出来就是没真懂
+- 不装大佬，bug 该有还是会有，一个一个修
 
-> This profile is a work in progress — just like the code.
+> Learning Python, one bug at a time.
+
